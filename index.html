@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lugn Lera Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-wrap">
+      <a href="#" class="brand">Lugn Lera</a>
+      <nav class="menu">
+        <a href="#">Hem</a>
+        <a href="#">Om</a>
+        <a href="#">Shop</a>
+      </nav>
+      <button class="cart-button" type="button">
+        Cart
+        <span id="cartCount" class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Shop in style</h1>
+      <p>En enkel shop-sida med produkter och varukorg</p>
+    </div>
+  </section>
+
+  <main class="content">
+    <section class="product-grid">
+      <article class="card">
+        <div class="image-box">Produkter</div>
+        <div class="card-body">
+          <h2>Sandmugg</h2>
+          <p class="price">179 kr</p>
+          <button class="buy-btn" data-name="Sandmugg" data-price="179">Add to cart</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="image-box">Produkter</div>
+        <div class="card-body">
+          <h2>Dimmugg</h2>
+          <p class="price">195 kr</p>
+          <button class="buy-btn" data-name="Dimmugg" data-price="195">Add to cart</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="badge">Sale</div>
+        <div class="image-box">Produkter</div>
+        <div class="card-body">
+          <h2>Rostkant</h2>
+          <p class="price"><span class="old-price">209 kr</span> 169 kr</p>
+          <button class="buy-btn" data-name="Rostkant" data-price="169">Add to cart</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="image-box">Produkter</div>
+        <div class="card-body">
+          <h2>Skogslinje</h2>
+          <p class="price">189 kr</p>
+          <button class="buy-btn" data-name="Skogslinje" data-price="189">Add to cart</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="badge">Sale</div>
+        <div class="image-box">Produkter</div>
+        <div class="card-body">
+          <h2>Kritmugg</h2>
+          <p class="price"><span class="old-price">169 kr</span> 149 kr</p>
+          <button class="buy-btn" data-name="Kritmugg" data-price="149">Add to cart</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="image-box">Produkter</div>
+        <div class="card-body">
+          <h2>Blek Botten</h2>
+          <p class="price">215 kr</p>
+          <button class="buy-btn" data-name="Blek Botten" data-price="215">Add to cart</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="image-box">Produkter</div>
+        <div class="card-body">
+          <h2>Lerkopp</h2>
+          <p class="price">159 kr</p>
+          <button class="buy-btn" data-name="Lerkopp" data-price="159">Add to cart</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="badge">Sale</div>
+        <div class="image-box">Produkter</div>
+        <div class="card-body">
+          <h2>Morgonmugg</h2>
+          <p class="price"><span class="old-price">199 kr</span> 175 kr</p>
+          <button class="buy-btn" data-name="Morgonmugg" data-price="175">Add to cart</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="cart-panel">
+      <h2>Varukorg</h2>
+      <ul id="cartList" class="cart-list">
+        <li class="empty">Inga varor än</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
